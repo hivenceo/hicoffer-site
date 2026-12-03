@@ -45,6 +45,7 @@ button{font:inherit;cursor:pointer}
 .f input[type=checkbox]{width:18px;height:18px;margin-right:8px;vertical-align:-3px}
 .f small{display:block;font-size:13px;color:var(--sub)}
 #sf.off{opacity:.55}
+.it{margin-top:16px}.ih b{font-weight:700}.ih em{font-style:normal;font-size:13px;font-weight:600;color:var(--err);margin-left:6px}.ih em.o{color:var(--faint)}.it .f{margin-top:6px}.it small.in{display:block;font-size:13px;color:var(--sub)}
 .msg{margin-top:12px;font-weight:700;color:var(--err)}
 .mm h3{font-size:16px;font-weight:800;margin-top:14px;color:var(--c1)}
 .mm div{margin:6px 0 0 12px}.mm div span{font-size:14px;color:var(--sub);margin-left:6px}
@@ -63,9 +64,10 @@ button{font:inherit;cursor:pointer}
 </main>
 <script>
 (function(){
-var L={"SM": [["SM-01", "基本整理", "重复数据整理 · 文件夹与文件整理 · 恢复（撤销）", 0, "免费", "免费"], ["SM-02", "Hi DAM 分类体系的应用", "按分类体系自动分类、命名和整理", 1, "免费", "付费服务（订阅）"], ["SM-03", "附加服务 · HiAad", "广告与有害文件拦截规则的持续更新", 1, "免费", "付费服务（订阅）"], ["SM-04", "附加服务 · 存储介质同步与镜像", "驱动器、外置硬盘、USB 与设备之间的同步", 1, "免费", "付费服务（订阅）"], ["SM-05", "数字保险库（KEYCOVER）", "将所选资产加密保存于保险库并确认原件", 1, "免费", "付费服务（订阅）"], ["SM-06", "负责的恢复（原状恢复）", "按原状恢复", 1, "不保证", "付费服务（订阅）"], ["SM-07", "用户仪表板 · 设备管理", "查看本机的资产构成与管理状态", 1, "免费", "付费服务（订阅）"]], "SF": [["email", "电子邮箱", "text", 1, "账号识别 · 本人确认 · 必要通知"], ["pw", "密码（不少于 10 位）", "password", 1, "仅保存不可还原的转换值"], ["age", "我已满 19 周岁", "check", 1, "不收集出生日期"], ["tos", "我同意使用条款", "check", 1, ""], ["pi", "我同意收集和使用个人信息", "check", 1, "项目：电子邮箱、密码（转换值）、年满19周岁确认、同意的条款与政策版本及时间、注册设备标识与名称、注册时间·应用版本·操作系统、访问地址(IP)·国家 · 注销后 5 日内销毁(IP·国家 3 个月后删除)"], ["name", "称呼", "text", 0, "通知中的称呼"], ["mail", "接收通知邮件", "check", 0, ""]], "MM": [["会员 / 我的主页", [["我的服务模式", "查看并切换已勾选的模式"], ["我的设备 · 存储介质", "已注册的设备及相连的存储介质"], ["付费服务（订阅）", "测试期间免费 · 商用版的订阅费用与付款条件将在发布前另行公告"], ["数字保险库 · 恢复记录", "保险库状态与密钥位置提示（不显示密钥值）"]]], ["个人信息", [["查看 · 修改我的信息", "邮箱 · 称呼 · 通知邮件"], ["修改密码", ""], ["同意记录 · 撤回同意", "所同意的条款与方针的版本和时间"], ["注销会员", "注册信息将及时（5 日内）销毁。设备内的文件和保险库保持不变"]]], ["帮助", [["请求帮助 · 发送意见", "先预览报告再发送（自愿同意）"]]]], "now": "当前", "sub": "付费服务（订阅）模式", "basic": "基本模式", "member0": "非会员", "beta": "测试版", "comm": "商用版", "nosign": "无需注册", "net0": "未联网 · 联网后请重新确认。", "net1": "已联网 · 注册服务器尚未开放（目前不发送任何内容）", "off": "勾选需要注册的服务模式后启用。", "req": "必填", "opt": "可选", "e1": "请输入格式正确的电子邮箱。", "e2": "密码须不少于 10 位。", "e3": "请勾选三项必填的确认与同意。", "closed": "注册服务器尚未开放。您填写的内容未发送或保存到任何地方。注册开放时将在本页告知。", "fail": "无法连接注册服务器，请稍后再试。", "sent": "已发送确认邮件。打开邮件中的链接后即完成注册。"};
+var L={"SM": [["SM-01", "基本整理", "重复数据整理 · 文件夹与文件整理 · 恢复（撤销）", 0, "免费", "免费"], ["SM-02", "Hi DAM 分类体系的应用", "按分类体系自动分类、命名和整理", 1, "免费", "付费服务（订阅）"], ["SM-03", "附加服务 · HiAad", "广告与有害文件拦截规则的持续更新", 1, "免费", "付费服务（订阅）"], ["SM-04", "附加服务 · 存储介质同步与镜像", "驱动器、外置硬盘、USB 与设备之间的同步", 1, "免费", "付费服务（订阅）"], ["SM-05", "数字保险库（KEYCOVER）", "将所选资产加密保存于保险库并确认原件", 1, "免费", "付费服务（订阅）"], ["SM-06", "负责的恢复（原状恢复）", "按原状恢复", 1, "不保证", "付费服务（订阅）"], ["SM-07", "用户仪表板 · 设备管理", "查看本机的资产构成与管理状态", 1, "免费", "付费服务（订阅）"]], "MM": [["会员 / 我的主页", [["我的服务模式", "查看并切换已勾选的模式"], ["我的设备 · 存储介质", "已注册的设备及相连的存储介质"], ["付费服务（订阅）", "测试期间免费 · 商用版的订阅费用与付款条件将在发布前另行公告"], ["数字保险库 · 恢复记录", "保险库状态与密钥位置提示（不显示密钥值）"]]], ["个人信息", [["查看 · 修改我的信息", "邮箱 · 称呼 · 通知邮件"], ["修改密码", ""], ["同意记录 · 撤回同意", "所同意的条款与方针的版本和时间"], ["注销会员", "注册信息将及时（5 日内）销毁。设备内的文件和保险库保持不变"]]], ["帮助", [["请求帮助 · 发送意见", "先预览报告再发送（自愿同意）"]]]], "now": "当前", "sub": "付费服务（订阅）模式", "basic": "基本模式", "member0": "非会员", "beta": "测试版", "comm": "商用版", "nosign": "无需注册", "net0": "未联网 · 联网后请重新确认。", "net1": "已联网 · 注册服务器尚未开放（目前不发送任何内容）", "off": "勾选需要注册的服务模式后启用。", "req": "必填", "opt": "可选", "e1": "请输入格式正确的电子邮箱。", "e2": "密码须不少于 10 位。", "e3": "请勾选三项必填的确认与同意。", "closed": "注册服务器尚未开放。您填写的内容未发送或保存到任何地方。注册开放时将在本页告知。", "fail": "无法连接注册服务器，请稍后再试。", "sent": "已发送确认邮件。打开邮件中的链接后即完成注册。"};
 /* 인터넷 연동: 가입 주소. 빈 값이면 「가입 서버 열기 전」이며 어떤 값도 보내지 않는다. */
-var API='';
+var API=window.HV_SIGNUP_API||'';
+var DEFP='../member_fields.json';
 var $=function(i){return document.getElementById(i)},st={am:'',sm:{}};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function need(){return L.SM.some(function(r){return r[3]&&st.sm[r[0]]})}
@@ -74,9 +76,13 @@ function draw(){
  var n=need();$('state').textContent=L.now+' '+(n?L.sub:L.basic)+' · '+L.member0;
  $('smList').innerHTML=L.SM.map(function(r){var fix=!r[3],c=fix||st.sm[r[0]];return '<label class="sm"><input type="checkbox" data-sm="'+r[0]+'"'+(c?' checked':'')+(fix?' disabled':'')+'><span><b>'+esc(r[1])+'</b>'+esc(r[2])+' · '+L.beta+' '+esc(r[4])+' · '+L.comm+' '+esc(r[5])+(fix?' · '+L.nosign:'')+'</span></label>'}).join('');
  $('sf').className='box'+(n?'':' off');$('net').textContent=n?(navigator.onLine===false?L.net0:L.net1):L.off;
- [].forEach.call($('form').querySelectorAll('input'),function(x){x.disabled=!n});$('bJoin').disabled=!n||navigator.onLine===false;
+ [].forEach.call($('form').querySelectorAll('input'),function(x){x.disabled=!n});$('bJoin').disabled=!D||!n||navigator.onLine===false;
 }
-$('sfList').innerHTML=L.SF.map(function(r){var t='<em'+(r[3]?'':' class="o"')+'>'+(r[3]?L.req:L.opt)+'</em>';return r[2]==='check'?'<label class="f"><span><input type="checkbox" name="'+r[0]+'">'+esc(r[1])+t+'</span><small>'+esc(r[4])+'</small></label>':'<label class="f"><span>'+esc(r[1])+t+'</span><input type="'+r[2]+'" name="'+r[0]+'" autocomplete="off"><small>'+esc(r[4])+'</small></label>'}).join('');
+/* 가입 항목은 정의 파일 member_fields.json 한 곳에서 읽는다(IC customer.html도 같은 파일). 항목 이름·순서·구분 = 회원가입 항목 스탠다드 1항 */
+var D=null,LG=(function(l){l=String(l||'ko').toLowerCase();return l.indexOf('zh')===0?'zh':l.slice(0,2)})(document.documentElement.lang);
+function tag(k){return '<em'+(k==='필수'?'':' class="o"')+'>'+esc(D['구분표시'][LG][k])+'</em>'}
+function inp(k){var x=D.form[k],lb=x.label[LG],hp=x.help[LG];return x.type==='check'?'<label class="f"><span><input type="checkbox" name="'+k+'">'+esc(lb)+'</span>'+(hp?'<small>'+esc(hp)+'</small>':'')+'</label>':'<label class="f"><input type="'+x.type+'" name="'+k+'" placeholder="'+esc(lb)+'" aria-label="'+esc(lb)+'" autocomplete="off">'+(hp?'<small>'+esc(hp)+'</small>':'')+'</label>'}
+function drawSF(){$('sfList').innerHTML=D.items.map(function(it){var n=it.note_i18n?it.note_i18n[LG]:'';return '<div class="it" data-item="'+it.no+'" data-kind="'+esc(it.kind)+'"><div class="ih"><b>'+esc(it.name[LG])+'</b>'+tag(it.kind)+'</div>'+it.form.map(inp).join('')+(!it.form.length&&n?'<small class="in">'+esc(n)+'</small>':'')+'</div>'}).join('')}
 $('mmList').innerHTML=L.MM.map(function(g){return '<h3>'+esc(g[0])+'</h3>'+g[1].map(function(r){return '<div><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span></div>'}).join('')}).join('');
 $('bBasic').onclick=function(){st.am='basic';st.sm={};draw()};
 $('bSub').onclick=function(){st.am='sub';st.sm={};L.SM.forEach(function(r){if(r[3])st.sm[r[0]]=true});draw()};
@@ -87,10 +93,12 @@ function say(t){$('msg').textContent=t;$('msg').hidden=false}
 $('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,em=f.email.value.trim(),pw=f.pw.value;
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return say(L.e1);if(pw.length<10)return say(L.e2);if(!(f.age.checked&&f.tos.checked&&f.pi.checked))return say(L.e3);
  if(!API){f.pw.value='';return say(L.closed)}
- var body=JSON.stringify({email:em,password:pw,name:f.name.value.trim(),mail:f.mail.checked,modes:L.SM.filter(function(r){return r[3]&&st.sm[r[0]]}).map(function(r){return r[0]}),lang:document.documentElement.lang});f.pw.value='';
+ var q=new URLSearchParams(location.search),at=new Date().toISOString();
+ var body=JSON.stringify({email:em,password:pw,age19:true,consent:{tos:{ver:D['동의판'].tos,at:at},pi:{ver:D['동의판'].pi,at:at}},device:{id:q.get('dev')||'',name:q.get('devname')||''},app:q.get('appver')||'',os:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'',name:f.name.value.trim(),mail:f.mail.checked,modes:L.SM.filter(function(r){return r[3]&&st.sm[r[0]]}).map(function(r){return r[0]}),lang:document.documentElement.lang});f.pw.value='';
  fetch(API+'/api/member/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:body}).then(function(r){say(r.ok?L.sent:L.fail)}).catch(function(){say(L.fail)});
 });
 draw();
+fetch(DEFP,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){D=j;drawSF();draw()},function(){D=null;draw()});
 })();
 </script>
 </body></html>

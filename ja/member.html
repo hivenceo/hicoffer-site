@@ -45,6 +45,7 @@ button{font:inherit;cursor:pointer}
 .f input[type=checkbox]{width:18px;height:18px;margin-right:8px;vertical-align:-3px}
 .f small{display:block;font-size:13px;color:var(--sub)}
 #sf.off{opacity:.55}
+.it{margin-top:16px}.ih b{font-weight:700}.ih em{font-style:normal;font-size:13px;font-weight:600;color:var(--err);margin-left:6px}.ih em.o{color:var(--faint)}.it .f{margin-top:6px}.it small.in{display:block;font-size:13px;color:var(--sub)}
 .msg{margin-top:12px;font-weight:700;color:var(--err)}
 .mm h3{font-size:16px;font-weight:800;margin-top:14px;color:var(--c1)}
 .mm div{margin:6px 0 0 12px}.mm div span{font-size:14px;color:var(--sub);margin-left:6px}
@@ -63,9 +64,10 @@ button{font:inherit;cursor:pointer}
 </main>
 <script>
 (function(){
-var L={"SM": [["SM-01", "基本の整理", "重複データの整理・フォルダーとファイルの整理・復旧（元に戻す）", 0, "無料", "無料"], ["SM-02", "Hi DAM 分類体系の適用", "分類体系に基づく分類・命名・整理の自動適用", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-03", "付加サービス · HiAad", "広告・有害ファイル遮断ルールの継続更新", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-04", "付加サービス · 記憶媒体の同期・ミラーリング", "ドライブ・外付け・USBと機器の間の同期", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-05", "デジタル金庫（KEYCOVER）", "選んだ資産を金庫に暗号化して保管、原本確認", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-06", "責任を負う復旧（原状回復）", "元の状態のまま復旧", 1, "保証されません", "有料サービス（サブスクリプション）"], ["SM-07", "ユーザーダッシュボード · 機器管理", "ご自身の機器の資産構成と管理状態の確認", 1, "無料", "有料サービス（サブスクリプション）"]], "SF": [["email", "メールアドレス", "text", 1, "アカウントの識別・本人確認・必要なお知らせ"], ["pw", "パスワード（10文字以上）", "password", 1, "復元できない形に変換した値のみ保存します"], ["age", "満19歳以上です", "check", 1, "生年月日は取得しません"], ["tos", "利用規約に同意します", "check", 1, ""], ["pi", "個人情報の収集・利用に同意します", "check", 1, "項目：メールアドレス、パスワード（変換値）、19歳以上の確認、同意した規約・方針の版と日時、登録端末の識別子・名称、登録日時・アプリのバージョン・OS、接続アドレス(IP)・国 · 退会後5日以内に破棄(IP・国は3か月後に削除)"], ["name", "表示名", "text", 0, "お知らせでの呼び名"], ["mail", "お知らせメールを受け取ります", "check", 0, ""]], "MM": [["会員 / マイホーム", [["マイサービスモード", "チェックしたモードの確認と切り替え"], ["マイ機器 · 記憶媒体", "登録した機器と接続された記憶媒体"], ["有料サービス（サブスクリプション）", "ベータ期間中は無料 · 商用版の料金・決済条件はリリース前に別途お知らせします"], ["デジタル金庫 · 復旧履歴", "金庫の状態とキーの場所の案内（キーの値は表示しません）"]]], ["個人情報", [["登録情報の確認 · 変更", "メール · 表示名 · お知らせメール"], ["パスワードの変更", ""], ["同意履歴 · 同意の撤回", "同意した規約・方針の版と日時"], ["退会", "登録情報は遅滞なく（5日以内）破棄します。機器内のファイルと金庫はそのまま残ります"]]], ["サポート", [["サポート依頼 · ご意見の送信", "レポートを確認してから送信します（任意の同意）"]]]], "now": "現在", "sub": "有料サービス（サブスクリプション）モード", "basic": "基本モード", "member0": "会員ではありません", "beta": "ベータ", "comm": "商用", "nosign": "会員登録不要", "net0": "インターネット未接続 · 接続後にもう一度ご確認ください。", "net1": "インターネット接続あり · 登録サーバー開設前（現在は何も送信しません）", "off": "会員登録が必要なサービスモードにチェックを入れると有効になります。", "req": "必須", "opt": "任意", "e1": "メールアドレスを正しい形式で入力してください。", "e2": "パスワードは10文字以上にしてください。", "e3": "必須の確認・同意3項目にチェックを入れてください。", "closed": "登録サーバーは開設前です。入力された値はどこにも送信・保存していません。登録が始まりましたらこのページでお知らせします。", "fail": "登録サーバーに接続できませんでした。しばらくしてからもう一度お試しください。", "sent": "確認メールを送信しました。メール内のリンクを開くと登録が完了します。"};
+var L={"SM": [["SM-01", "基本の整理", "重複データの整理・フォルダーとファイルの整理・復旧（元に戻す）", 0, "無料", "無料"], ["SM-02", "Hi DAM 分類体系の適用", "分類体系に基づく分類・命名・整理の自動適用", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-03", "付加サービス · HiAad", "広告・有害ファイル遮断ルールの継続更新", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-04", "付加サービス · 記憶媒体の同期・ミラーリング", "ドライブ・外付け・USBと機器の間の同期", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-05", "デジタル金庫（KEYCOVER）", "選んだ資産を金庫に暗号化して保管、原本確認", 1, "無料", "有料サービス（サブスクリプション）"], ["SM-06", "責任を負う復旧（原状回復）", "元の状態のまま復旧", 1, "保証されません", "有料サービス（サブスクリプション）"], ["SM-07", "ユーザーダッシュボード · 機器管理", "ご自身の機器の資産構成と管理状態の確認", 1, "無料", "有料サービス（サブスクリプション）"]], "MM": [["会員 / マイホーム", [["マイサービスモード", "チェックしたモードの確認と切り替え"], ["マイ機器 · 記憶媒体", "登録した機器と接続された記憶媒体"], ["有料サービス（サブスクリプション）", "ベータ期間中は無料 · 商用版の料金・決済条件はリリース前に別途お知らせします"], ["デジタル金庫 · 復旧履歴", "金庫の状態とキーの場所の案内（キーの値は表示しません）"]]], ["個人情報", [["登録情報の確認 · 変更", "メール · 表示名 · お知らせメール"], ["パスワードの変更", ""], ["同意履歴 · 同意の撤回", "同意した規約・方針の版と日時"], ["退会", "登録情報は遅滞なく（5日以内）破棄します。機器内のファイルと金庫はそのまま残ります"]]], ["サポート", [["サポート依頼 · ご意見の送信", "レポートを確認してから送信します（任意の同意）"]]]], "now": "現在", "sub": "有料サービス（サブスクリプション）モード", "basic": "基本モード", "member0": "会員ではありません", "beta": "ベータ", "comm": "商用", "nosign": "会員登録不要", "net0": "インターネット未接続 · 接続後にもう一度ご確認ください。", "net1": "インターネット接続あり · 登録サーバー開設前（現在は何も送信しません）", "off": "会員登録が必要なサービスモードにチェックを入れると有効になります。", "req": "必須", "opt": "任意", "e1": "メールアドレスを正しい形式で入力してください。", "e2": "パスワードは10文字以上にしてください。", "e3": "必須の確認・同意3項目にチェックを入れてください。", "closed": "登録サーバーは開設前です。入力された値はどこにも送信・保存していません。登録が始まりましたらこのページでお知らせします。", "fail": "登録サーバーに接続できませんでした。しばらくしてからもう一度お試しください。", "sent": "確認メールを送信しました。メール内のリンクを開くと登録が完了します。"};
 /* 인터넷 연동: 가입 주소. 빈 값이면 「가입 서버 열기 전」이며 어떤 값도 보내지 않는다. */
-var API='';
+var API=window.HV_SIGNUP_API||'';
+var DEFP='../member_fields.json';
 var $=function(i){return document.getElementById(i)},st={am:'',sm:{}};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function need(){return L.SM.some(function(r){return r[3]&&st.sm[r[0]]})}
@@ -74,9 +76,13 @@ function draw(){
  var n=need();$('state').textContent=L.now+' '+(n?L.sub:L.basic)+' · '+L.member0;
  $('smList').innerHTML=L.SM.map(function(r){var fix=!r[3],c=fix||st.sm[r[0]];return '<label class="sm"><input type="checkbox" data-sm="'+r[0]+'"'+(c?' checked':'')+(fix?' disabled':'')+'><span><b>'+esc(r[1])+'</b>'+esc(r[2])+' · '+L.beta+' '+esc(r[4])+' · '+L.comm+' '+esc(r[5])+(fix?' · '+L.nosign:'')+'</span></label>'}).join('');
  $('sf').className='box'+(n?'':' off');$('net').textContent=n?(navigator.onLine===false?L.net0:L.net1):L.off;
- [].forEach.call($('form').querySelectorAll('input'),function(x){x.disabled=!n});$('bJoin').disabled=!n||navigator.onLine===false;
+ [].forEach.call($('form').querySelectorAll('input'),function(x){x.disabled=!n});$('bJoin').disabled=!D||!n||navigator.onLine===false;
 }
-$('sfList').innerHTML=L.SF.map(function(r){var t='<em'+(r[3]?'':' class="o"')+'>'+(r[3]?L.req:L.opt)+'</em>';return r[2]==='check'?'<label class="f"><span><input type="checkbox" name="'+r[0]+'">'+esc(r[1])+t+'</span><small>'+esc(r[4])+'</small></label>':'<label class="f"><span>'+esc(r[1])+t+'</span><input type="'+r[2]+'" name="'+r[0]+'" autocomplete="off"><small>'+esc(r[4])+'</small></label>'}).join('');
+/* 가입 항목은 정의 파일 member_fields.json 한 곳에서 읽는다(IC customer.html도 같은 파일). 항목 이름·순서·구분 = 회원가입 항목 스탠다드 1항 */
+var D=null,LG=(function(l){l=String(l||'ko').toLowerCase();return l.indexOf('zh')===0?'zh':l.slice(0,2)})(document.documentElement.lang);
+function tag(k){return '<em'+(k==='필수'?'':' class="o"')+'>'+esc(D['구분표시'][LG][k])+'</em>'}
+function inp(k){var x=D.form[k],lb=x.label[LG],hp=x.help[LG];return x.type==='check'?'<label class="f"><span><input type="checkbox" name="'+k+'">'+esc(lb)+'</span>'+(hp?'<small>'+esc(hp)+'</small>':'')+'</label>':'<label class="f"><input type="'+x.type+'" name="'+k+'" placeholder="'+esc(lb)+'" aria-label="'+esc(lb)+'" autocomplete="off">'+(hp?'<small>'+esc(hp)+'</small>':'')+'</label>'}
+function drawSF(){$('sfList').innerHTML=D.items.map(function(it){var n=it.note_i18n?it.note_i18n[LG]:'';return '<div class="it" data-item="'+it.no+'" data-kind="'+esc(it.kind)+'"><div class="ih"><b>'+esc(it.name[LG])+'</b>'+tag(it.kind)+'</div>'+it.form.map(inp).join('')+(!it.form.length&&n?'<small class="in">'+esc(n)+'</small>':'')+'</div>'}).join('')}
 $('mmList').innerHTML=L.MM.map(function(g){return '<h3>'+esc(g[0])+'</h3>'+g[1].map(function(r){return '<div><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span></div>'}).join('')}).join('');
 $('bBasic').onclick=function(){st.am='basic';st.sm={};draw()};
 $('bSub').onclick=function(){st.am='sub';st.sm={};L.SM.forEach(function(r){if(r[3])st.sm[r[0]]=true});draw()};
@@ -87,10 +93,12 @@ function say(t){$('msg').textContent=t;$('msg').hidden=false}
 $('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,em=f.email.value.trim(),pw=f.pw.value;
  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return say(L.e1);if(pw.length<10)return say(L.e2);if(!(f.age.checked&&f.tos.checked&&f.pi.checked))return say(L.e3);
  if(!API){f.pw.value='';return say(L.closed)}
- var body=JSON.stringify({email:em,password:pw,name:f.name.value.trim(),mail:f.mail.checked,modes:L.SM.filter(function(r){return r[3]&&st.sm[r[0]]}).map(function(r){return r[0]}),lang:document.documentElement.lang});f.pw.value='';
+ var q=new URLSearchParams(location.search),at=new Date().toISOString();
+ var body=JSON.stringify({email:em,password:pw,age19:true,consent:{tos:{ver:D['동의판'].tos,at:at},pi:{ver:D['동의판'].pi,at:at}},device:{id:q.get('dev')||'',name:q.get('devname')||''},app:q.get('appver')||'',os:(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'',name:f.name.value.trim(),mail:f.mail.checked,modes:L.SM.filter(function(r){return r[3]&&st.sm[r[0]]}).map(function(r){return r[0]}),lang:document.documentElement.lang});f.pw.value='';
  fetch(API+'/api/member/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:body}).then(function(r){say(r.ok?L.sent:L.fail)}).catch(function(){say(L.fail)});
 });
 draw();
+fetch(DEFP,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){D=j;drawSF();draw()},function(){D=null;draw()});
 })();
 </script>
 </body></html>
